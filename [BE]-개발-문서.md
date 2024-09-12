@@ -45,13 +45,13 @@
     - 모든 필드 `private final`
         - 기본(원시)형 타입으로 선언하기
 
-### Business Logic Layer
+#### Business Logic Layer
 
 - **서비스**
     - query - `Domain + Query + Service`
     - query 외 - `Domain + Command + Service`
 
-### Data Access Layer
+#### Data Access Layer
 
 - **레퍼지토리**
     - 네이밍 : `Domain + Repository`
