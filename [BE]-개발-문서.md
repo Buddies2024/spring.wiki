@@ -20,6 +20,8 @@
     ├── service
     └── ui
         └── dto
+	     ├── request
+	     └── response
     ```
     
 - 도메인과 같은 단에 `글로벌(global)` 디렉터리
@@ -39,11 +41,11 @@
 - **컨트롤러**
     - 네이밍 : `Domain + Controller`
 - **DTO**
-    - 요청 - `Domain + Request + Dto`
-    - 응답 - `Domain + Response + Dto`
-    - `static` class
-    - 모든 필드 `private final`
-        - 기본(원시)형 타입으로 선언하기
+  - request / response 폴더 분리하기
+  - 요청 dto 네이밍 : `Domain + Request`
+  - 응답 dto 네이밍 : `Domain + Response`
+  - `Record` 사용
+  - 기본(원시)형 타입으로 선언하기
 
 #### Business Logic Layer
 
