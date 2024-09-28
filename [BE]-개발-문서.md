@@ -39,51 +39,34 @@
 #### Presentation Layer
 
 - **컨트롤러**
-    - 네이밍 : `Domain + Controller`
+    - 네이밍 : `Domain명 + Controller`
 - **DTO**
   - request / response 폴더 분리하기
-  - 요청 dto 네이밍 : `Domain + Request`
-  - 응답 dto 네이밍 : `Domain + Response`
+  - 요청 dto 네이밍 : `Domain명 + Request`
+  - 응답 dto 네이밍 : `Domain명 + Response`
   - `Record` 사용
-  - 기본(원시)형 타입으로 선언하기
 
 #### Business Logic Layer
 
 - **서비스**
-    - query - `Domain + Query + Service`
-    - query 외 - `Domain + Command + Service`
+    - query - `Domain명 + Query + Service`
+    - query 외 - `Domain명 + Command + Service`
 
 #### Data Access Layer
 
 - **레퍼지토리**
-    - 네이밍 : `Domain + Repository`
+    - 네이밍 : `Domain명 + Repository`
 - **엔티티**
-    - 빌더 사용
+    - 빌더 패턴 사용
     - setter 사용 X
         - 업데이트에 필요한 메서드 생성해서 사용하기
     - 롬복(Lombok)
-    
-    ```java
-    @Getter
-    @Builder
-    @NoArgsConstructor(access = PROTECTED)
-    @AllArgsConstructor(access = PRIVATE)
-    ```
-    
+
     - id 생성 전략 : `GenerationType.IDENTITY`
     - 모든 엔티티에 id 필드에 @Column 어노테이션 추가
     - 모든 필드의 타입은 참조형으로 통일
     - 선언 이후 변동이 없는 필드에 한해서 `final` 선언하기
     - 일대일, 다대일 연관관계 지연 로딩 설정하기 (`fetch = FetchType.LAZY`)
-
-### Exception enum 
-- 400번대 상태 코드의 경우, 
-  - 상수 마지막에 상태코드 사유 구절 붙이기
-  - Ex. `DIARY_NOT_FOUND`
-- 500번대 상태 코드의 경우, 
-  - 상수명 마지막에 Java Exception 네이밍 붙이기
-  - 어떤 에러인지 직관적으로 이해할 수 있는 네이밍
-  - Ex. 
 
 ### import문
 - 와일드 카드 사용 지양
