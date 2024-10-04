@@ -6,7 +6,6 @@
 ## Spring Boot: `3.2.9`
 
 ## postgreSQL: 
-- 
 
 ---
 # 디렉터리 구조
@@ -44,13 +43,16 @@
   - request / response 폴더 분리하기
   - 요청 dto 네이밍 : `Domain명 + Request`
   - 응답 dto 네이밍 : `Domain명 + Response`
-  - `Record` 사용
+  - `record` 사용
 
 #### Business Logic Layer
 
 - **서비스**
-    - query - `Domain명 + Query + Service`
-    - query 외 - `Domain명 + Command + Service`
+    - CRUD 작업을 하는 서비스
+      - query - `Domain명 + Query + Service`
+      - query 외 - `Domain명 + Command + Service`
+    - 그 외 작업
+      - 어떤 서비스인지 직관적으로 드러나는 네이밍
 
 #### Data Access Layer
 
