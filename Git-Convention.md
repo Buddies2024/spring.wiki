@@ -12,12 +12,10 @@
 
 Branch | Description | Example
 -- | -- | --
-`main` | 제품으로 출시될 수 있는 브렌치 <br>배포 이력 관리 | main |
-| `develop` | 개발 브렌치<br>배포 가능한 상태일 때, main 브렌치로 합병 | develop |
+`main` | 개발 브렌치<br>배포도 진행 | main |
 | `feature` | 새로운 기능 개발 | back/feature/login-api |
 | `bugfix` | 버그 수정 | front/bugfix/login-api |
-| `release` | 출시 버전을 준비하는 브렌치 | release-1.2 |
-| `hotfix` | 출시 버전에서 발생한 버그를 수정하기 위한 브렌치 | release-1.2.1 |
+| `refactor` | 리팩터링 작업 | back/refactor/login-api |
 
 
 ---
