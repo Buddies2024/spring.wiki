@@ -13,7 +13,7 @@
 Branch | Description | Example
 -- | -- | --
 `main` | 배포 브렌치 | main |
-| `release` | 배포 준비 브렌치 | release/v1.0 |
+| `release` | 배포 준비 브렌치. 버전 관리 | release/v1.0 |
 | `hotfix` | main 브렌치에서 발생한 버그 해결 브렌치 | hotfix/v1.0.1 |
 | `develop` | 개발 브렌치 | develop |
 | `feature` | 새로운 기능 개발 | back/feature/login-api |
