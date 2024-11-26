@@ -77,10 +77,11 @@
 ```java
 public ReservationService(
             ReservationRepository reservationRepository,
-            ReservationValidator reservationValidator) {
+            ReservationValidator reservationValidator
+) {
         this.reservationRepository = reservationRepository;
         this.reservationValidator = reservationValidator;
-    }
+}
 ```
 
 ### 테스트
