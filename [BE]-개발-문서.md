@@ -39,6 +39,7 @@
 
 - **컨트롤러**
     - 네이밍 : `Domain명 + Controller`
+        - api 의 경우 앞에 Api 추가
 - **DTO**
   - request / response 폴더 분리하기
   - 요청 dto 네이밍 : `Domain명 + Request`
@@ -49,10 +50,8 @@
 
 - **서비스**
     - CRUD 작업을 하는 서비스
-      - query - `Domain명 + Query + Service`
-      - query 외 - `Domain명 + Command + Service`
-    - 그 외 작업
-      - 어떤 서비스인지 직관적으로 드러나는 네이밍
+      - 조회 : `Domain명 + Query + Service`
+      - 그 외 작업 :  어떤 서비스인지 직관적으로 드러나는 네이밍
 
 #### Data Access Layer
 
@@ -65,7 +64,6 @@
     - 롬복(Lombok)
 
     - id 생성 전략 : `GenerationType.IDENTITY`
-    - 모든 엔티티에 id 필드에 @Column 어노테이션 추가
     - 모든 필드의 타입은 참조형으로 통일
     - 선언 이후 변동이 없는 필드에 한해서 `final` 선언하기
     - 일대일, 다대일 연관관계 지연 로딩 설정하기 (`fetch = FetchType.LAZY`)
@@ -86,4 +84,8 @@ public ReservationService(
 ```
 
 ### 테스트
- 
+- main 코드와 동일한 디렉터리 구조 가짐. 도메인으로 분리.
+- Repository 단위 테스트는 domain 패키지 안에서. `class 이름 + UnitTest` 네이밍 가짐
+- Service 단위 테스트는 service 패키지 안에서. `class 이름 + UnitTest` 네이밍 가짐
+- 통합 테스트(API 테스트)는 api 패키지 안에서. `test하려는 api 이름 + ApiTest` 네이밍 가짐
+    - 실제 서버와 동일한 환경에서의 테스트를 위하여 `SpringBootTest.WebEnvironment.RANDOM_PORT` + `RestAssured` 를 사용하여 테스트 서버 + 클라이언트 구축
